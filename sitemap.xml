@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ia51mais.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -44,27 +44,51 @@
   </url>
   <url>
     <loc>https://ia51mais.com/gemini/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ia51mais.com/chatgpt/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ia51mais.com/claude/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ia51mais.com/ias-gratuitas/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ia51mais.com/gemini/google-transforma-fotos-em-video-com-musica-sem-saber-editar/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ia51mais.com/chatgpt/chatgpt-ajuda-a-achar-show-jogo-e-teatro-perto-de-voce/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ia51mais.com/claude/ia-achou-falha-na-seguranca-da-internet-seus-dados-estao-em-risco/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ia51mais.com/ias-gratuitas/deepseek-ia-gratuita-comecou-a-limitar-o-uso-de-graca/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ia51mais.com/ia-e-relacoes/avatares-de-ia-de-pessoas-falecidas-desafiam-luto-e-lei/</loc>
