@@ -44,7 +44,6 @@
   <h1>Idoso sozinho recebe ligação de uma inteligência artificial: vale a pena essa companhia por telefone?</h1>
   
   <p class="linha-fina">A americana Meela liga por telefone para conversar com idosos que moram sozinhos — sem aplicativo, só a voz do outro lado da linha perguntando como foi o dia. Especialistas reforçam: é um complemento à companhia humana, nunca um substituto.</p>
-  <button class="btn-receber-art" type="button" onclick="abrirCadIA51()">🔔 Quero receber mais notícias sobre IA e Relações</button>
   <div class="caixa-audio">
     <span class="rotulo-audio">🔊 Ouvir esta notícia</span>
     <audio controls preload="none" src="/audio/idoso-sozinho-recebe-ligacao-de-uma-ia-vale-a-pena-essa-companhia-por-telefone.mp3">
@@ -67,51 +66,5 @@
   <p class="voltar-rodape"><a href="/ia-e-relacoes/">← Ver todas as notícias de IA e Relações</a> · <a href="/">Página inicial</a></p>
 </main>
 
-<style>
-.btn-receber-art{display:inline-flex;align-items:center;gap:10px;font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;font-size:17px;font-weight:700;background:#fff;color:#16110d;border:2px solid #16110d;border-radius:999px;padding:12px 24px;cursor:pointer;margin:4px 0 20px;line-height:1.2;transition:background .2s,color .2s}
-.btn-receber-art:hover{background:#16110d;color:#fff}
-#cadIA51{position:fixed;inset:0;background:rgba(22,17,13,.55);display:none;align-items:center;justify-content:center;z-index:9999;padding:16px}
-#cadIA51.on{display:flex}
-#cadIA51 .cx{background:#faf7f1;border-radius:16px;max-width:420px;width:100%;padding:28px 24px;font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;position:relative;box-sizing:border-box}
-#cadIA51 h3{font-family:Palatino,Georgia,serif;font-weight:400;font-size:23px;line-height:1.25;margin:0 0 6px;color:#16110d}
-#cadIA51 .sb{font-size:15px;color:#6b5c4d;margin:0 0 18px}
-#cadIA51 input{width:100%;box-sizing:border-box;font-size:16px;padding:12px 14px;margin:0 0 12px;border:1.5px solid #d9cebc;border-radius:10px;background:#fff;color:#16110d}
-#cadIA51 input:focus{outline:none;border-color:#a8321e}
-#cadIA51 .env{width:100%;font-size:17px;font-weight:700;padding:13px;background:#16110d;color:#fff;border:none;border-radius:999px;cursor:pointer}
-#cadIA51 .fx{position:absolute;top:10px;right:16px;background:none;border:none;font-size:28px;color:#6b5c4d;cursor:pointer;line-height:1}
-#cadIA51 .nt{font-size:13px;color:#6b5c4d;text-align:center;margin:10px 0 0}
-#cadIA51 .ok{font-weight:700;color:#1c6b4a;text-align:center;margin:8px 0 0;display:none}
-</style>
-<div id="cadIA51" role="dialog" aria-modal="true" aria-label="Cadastro de notícias">
-  <div class="cx">
-    <button class="fx" type="button" aria-label="Fechar" onclick="fecharCadIA51()">&times;</button>
-    <h3>Cadastre-se para receber notícias sobre <span style="color:#4a3d78">IA e Relações</span></h3>
-    <p class="sb">Escolha como prefere receber — WhatsApp, e-mail ou Telegram.</p>
-    <input id="c_zap" type="tel" placeholder="WhatsApp (ex: 11999998888)" inputmode="numeric" autocomplete="tel">
-    <input id="c_mail" type="email" placeholder="E-mail" autocomplete="email">
-    <input id="c_tg" type="text" placeholder="Telegram (@usuario) — opcional">
-    <button class="env" id="c_env" type="button" onclick="enviarCadIA51()">Quero receber ✓</button>
-    <p class="ok" id="c_ok">✅ Cadastro realizado! Em breve você recebe as novidades.</p>
-    <p class="nt">Sem spam. Você pode cancelar quando quiser.</p>
-  </div>
-</div>
-<script>
-(function(){
-  var U="https://script.google.com/macros/s/AKfycbw-8Bw4DR2xH_3gB_E8rXWVkQ4kcaJTnNeqfhDjFad1qIqPe8SXIdYXu2_vXACEKLFC/exec",C="IA e Relações";
-  window.abrirCadIA51=function(){var m=document.getElementById('cadIA51');m.classList.add('on');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('c_zap').focus()},60)};
-  window.fecharCadIA51=function(){document.getElementById('cadIA51').classList.remove('on');document.body.style.overflow=''};
-  document.getElementById('cadIA51').addEventListener('click',function(e){if(e.target.id==='cadIA51')window.fecharCadIA51()});
-  window.enviarCadIA51=function(){
-    var z=document.getElementById('c_zap').value.trim(),m=document.getElementById('c_mail').value.trim(),t=document.getElementById('c_tg').value.trim();
-    if(!z&&!m){alert('Por favor, preencha pelo menos o WhatsApp ou o e-mail.');return;}
-    var b=document.getElementById('c_env');b.disabled=true;b.textContent='Enviando...';
-    fetch(U,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({whatsapp:z,email:m,telegram:t,categoria:C,data:new Date().toISOString()})}).then(function(){
-      document.getElementById('c_ok').style.display='block';
-      document.getElementById('c_zap').value='';document.getElementById('c_mail').value='';document.getElementById('c_tg').value='';
-      setTimeout(window.fecharCadIA51,2000);
-    }).catch(function(){b.textContent='Tente de novo em instantes';b.disabled=false;});
-  };
-})();
-</script>
 </body>
 </html>

@@ -3184,7 +3184,7 @@ function abrirArtigo(slug){
       </div>
       <h2 id="tituloArtigo">${esc(n.titulo)}</h2>
       ${(n.fonte && n.autor !== undefined) ? `<p class="credito-art" style="font-size:13px;color:var(--tinta-3);margin:6px 0 14px">Fonte: ${esc(n.fonte.nome)}${n.autor ? ` — por ${esc(n.autor)}` : ``}</p>` : ``}
-      <button class="btn-receber" data-abrir-cadastro="${esc(n.cat)}" style="margin-top:0;margin-bottom:18px">🔔 Quero receber mais notícias sobre ${esc(e.nome)}</button>
+      ${n.data >= "2026-12-18" ? `<button class="btn-receber" data-abrir-cadastro="${esc(n.cat)}" style="margin-top:0;margin-bottom:18px">🔔 Quero receber mais notícias sobre ${esc(e.nome)}</button>` : ``}
       <div class="caixa-audio">
         <span class="rotulo-audio">🔊 Ouvir esta notícia</span>
         <audio controls preload="none" src="audio/${esc(n.slug)}.mp3">
